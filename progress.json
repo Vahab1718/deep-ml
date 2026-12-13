@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:11:36.264Z",
+  "generated_at": "2026-12-15T14:11:38.907Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-06T11:39:17.351Z",
       "last_pushed_at": "2026-12-06T11:39:17.351Z"
+    },
+    "problem:2319": {
+      "kind": "problem",
+      "id": "2319",
+      "title": "First Look at a Table: Shape, Types, Missing Values and Unique Counts",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2319",
+      "path": "problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts",
+      "first_solved_at": "2026-12-13T12:08:11.393Z",
+      "last_pushed_at": "2026-12-13T12:08:11.393Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
