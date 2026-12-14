@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:11:38.907Z",
+  "generated_at": "2026-12-15T14:11:41.319Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -22,6 +22,19 @@
       "path": "problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts",
       "first_solved_at": "2026-12-13T12:08:11.393Z",
       "last_pushed_at": "2026-12-13T12:08:11.393Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:2322": {
+      "kind": "problem",
+      "id": "2322",
+      "title": "Add Columns Computed from Other Columns",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2322",
+      "path": "problems/2322-add-columns-computed-from-other-columns",
+      "first_solved_at": "2026-12-14T12:39:40.416Z",
+      "last_pushed_at": "2026-12-14T12:39:40.416Z",
       "language": "python",
       "lines": 13
     }
